@@ -1,1 +1,1 @@
-[Flash SD from Windows](https://www.raspberrypi.org/documentation/installation/installing-images/windows.md)
+[Flash MicroSD from Windows](https://www.raspberrypi.org/documentation/installation/installing-images/windows.md)
