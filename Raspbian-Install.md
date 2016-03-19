@@ -1,5 +1,6 @@
 ## RaspBian Jessie
-> These instructions are if you installed raspbian your self and have an existing Pi. Requires JESSIE.
+> These instructions are if you installed raspbian your self and have an existing Pi. 
+> Requires Jessie!
 
 Need to install NodeJS v4 from Upstream:
 ```bash
