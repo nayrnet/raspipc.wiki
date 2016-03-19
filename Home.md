@@ -10,4 +10,4 @@ Welcome to the raspIPC.tv wiki!
 7. Setup your camera streams
 8. Configure your layout
 9. Apply your Layout
-10. Sit back and Enjoy!
+10. Sit back and Enjoy the view!
