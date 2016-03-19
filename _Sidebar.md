@@ -1,3 +1,4 @@
+* [Downloads](https://github.com/nayrnet/raspipc/releases)
 * [Camera Order](Camera Order)
 * [Troubleshooting](Troubleshooting)
 * [Frequently Asked Questions](FAQ)
